@@ -5,7 +5,10 @@ Revision note: from 12 fresh candidates (smart lock, Roomba, elevator,
 toddler, washer, pigeon, printer, intercom, appliances, goldfish,
 self-checkout, thermostat), the toddler/toy-oven line won on freshness
 and its concrete artifact ending; revised once to name Maya and land
-on 'bake them back' instead of a plain explanation.
+on 'bake them back' instead of a plain explanation. The ransom of
+three raisins plus a dinosaur sticker is the punchline artifact:
+a toddler-priced toll, paid in snack currency, that makes the delay
+feel witnessed rather than merely claimed.
 """
 import os
 
